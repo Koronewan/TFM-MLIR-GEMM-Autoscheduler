@@ -1,0 +1,160 @@
+{
+  "default_experiment": "baseline",
+  "base_config": "config/config.json",
+  "output_dir": "experiments",
+  "test_data_path": "data/test_data.json",
+  "oracle_db_dir": "db",
+  "experiments": {
+    "baseline": {
+      "title": "Baseline MaskablePPO scheduler",
+      "description": "Current training configuration used as the reference experiment.",
+      "hypothesis": "Baseline experiment",
+      "config_overrides": {
+        "runtime": {
+            "baseline_schedules": [
+              [64, 64, 32, 1, 1, 0]
+          ]
+        }
+      }
+    },
+    "better_baseline": {
+      "title": "Better Baseline",
+      "description": "Changing the baseline to one of the top families.",
+      "hypothesis": "Better reward function",
+      "config_overrides": {
+        "runtime": {
+            "baseline_schedules": [
+              [64, 64, 32, 1, 2, 2]
+          ]
+        }
+      }
+    },
+    "multi_baseline": {
+      "title": "Multi Baseline",
+      "description": "Use several standard baseline schedules",
+      "hypothesis": "Taking the best TFLOPS from multiple baseline schedules will avoid inflated rewards.",
+      "config_overrides": {
+        "runtime": {
+          "baseline_schedules": [
+            [64, 64, 32, 1, 2, 2],
+            [128, 64, 32, 2, 1, 2],
+            [64, 128, 32, 1, 2, 2]
+          ],
+          "baseline_compile_timeout_s": 3.0
+        }
+      }
+    },
+    "cublas_baseline": {
+      "title": "cuBLAS Baseline",
+      "description": "Use cuBLAS TFLOPS as the reward baseline.",
+      "hypothesis": "This rewarding gives a direct signal for matching the library baseline.",
+      "config_overrides": {
+        "reward": {
+          "baseline_source": "cublas"
+        }
+      }
+    },
+    "wq_reward": {
+      "title": "Wave-quantization Reward",
+      "description": "Add a small wave-quantization bonus.",
+      "hypothesis": "Using PTX-derived metadata in the reward will prefer better schedules without replacing the TFLOPS signal.",
+      "config_overrides": {
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": true,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.2,
+          "local_memory_penalty_per_kib": 0.0
+        }
+      }
+    },
+    "local_memory_reward": {
+      "title": "Local memory Reward",
+      "description": "Add a small local memory penalization",
+      "hypothesis": "Using PTX-derived metadata in the reward will prefer better schedules without replacing the TFLOPS signal.",
+      "config_overrides": {
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": true,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.0,
+          "local_memory_penalty_per_kib": 0.2
+        }
+      }
+    },
+    "metadata_reward": {
+      "title": "Metadata Reward",
+      "description": "Add a small wave-quantization bonus and penalize kernels that use local memory.",
+      "hypothesis": "Using PTX-derived metadata in the reward will prefer without replacing the TFLOPS signal.",
+      "config_overrides": {
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": true,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.2,
+          "local_memory_penalty_per_kib": 0.2
+        }
+      }
+    },
+    "arithmetic_intensity_observation": {
+      "title": "Arithmetic Intensity Observation",
+      "description": "Add global GEMM arithmetic intensity to the observation.",
+      "hypothesis": "A direct compute-intensity feature will help the policy choose better schedules",
+      "config_overrides": {
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": false,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.2,
+          "local_memory_penalty_per_kib": 0.2
+        },
+        "observation": {
+          "include_arithmetic_intensity": true,
+          "max_arithmetic_intensity": 4096.0
+        }
+      }
+    },
+    "shared_memory_availability_observation": {
+      "title": "Shared Memory Availability Observation",
+      "description": "Add remaining shared-memory capacity for normal shared memory and double buffering after CTA dimensions are selected.",
+      "hypothesis": "Giving the policy the shared-memory budget left by each CTA tile will help it choose the shared-memory mode that fits the selected tile dimensions.",
+      "config_overrides": {
+        "training": {
+          "total_timesteps": 100000
+        },
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": true,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.2,
+          "local_memory_penalty_per_kib": 0.2
+        },
+        "observation": {
+          "include_shared_memory_availability": true
+        }
+      }
+    },
+    "arithmetic_intensity_shared_memory_availability_observation": {
+      "title": "Arithmetic Intensity and Shared Memory Availability Observation",
+      "description": "Add both global GEMM arithmetic intensity and normalized remaining shared-memory capacity to the observation space.",
+      "hypothesis": "Combining compute-intensity and shared-memory features will help the policy choose schedules that match both problem balance.",
+      "config_overrides": {
+        "training": {
+          "total_timesteps": 50000
+        },
+        "reward": {
+          "baseline_source": "cublas",
+          "metadata_reward_enabled": true,
+          "wave_quantization_bonus_threshold": 0.8,
+          "wave_quantization_bonus": 0.2,
+          "local_memory_penalty_per_kib": 0.2
+        },
+        "observation": {
+          "include_arithmetic_intensity": true,
+          "max_arithmetic_intensity": 4096.0,
+          "include_shared_memory_availability": true
+        }
+      }
+    }
+  }
+}

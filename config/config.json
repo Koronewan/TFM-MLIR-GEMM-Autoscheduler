@@ -1,0 +1,60 @@
+{
+    "runtime": {
+        "module_name": "main_kernel",
+        "timeout_ms": 400.0,
+        "compile_timeout_s": 3.0,
+        "baseline_compile_timeout_s": 10.0,
+        "training": {
+            "warmup_runs": 2,
+            "benchmark_runs": 5
+        },
+        "test": {
+            "warmup_runs": 10,
+            "benchmark_runs": 50
+        }
+    },
+    "training": {
+        "total_timesteps": 50000,
+        "tensorboard_log": "runs/ppo_training",
+        "output_dir": "models",
+        "model_name": "maskable_ppo_scheduler",
+        "data_path": "data/train_data.json",
+        "policy": "MlpPolicy",
+        "seed": 0,
+        "learning_rate": 3e-4,
+        "n_steps": 4096,
+        "batch_size": 64,
+        "n_epochs": 10,
+        "gamma": 0.999,
+        "gae_lambda": 0.99,
+        "clip_range": 0.2,
+        "ent_coef": 0.05,
+        "vf_coef": 0.7,
+        "max_grad_norm": 0.5,
+        "verbose": 1,
+        "log_interval": 1
+    },
+    "reward": {
+        "failure_penalty": -1.0
+    },
+    "evaluation": {
+        "output_dir": "experiments/evaluations",
+        "data_path": "data/train_data.json"
+    },
+    "observation": {
+        "max_dimension": 20000
+    },
+    "gpu": {
+        "max_shared_memory_per_block": 102400,
+        "nvvm_chip": "sm_120",
+        "nvvm_features": "+ptx87"
+    },
+    "logging": {
+        "level": "INFO",
+        "third_party_level": "WARNING",
+        "quiet_loggers": [
+            "torch",
+            "mlir"
+        ]
+    }
+}

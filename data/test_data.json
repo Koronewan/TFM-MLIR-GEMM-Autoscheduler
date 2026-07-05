@@ -1,0 +1,134 @@
+[
+    {
+        "M": 512,
+        "N": 512,
+        "K": 7168,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.063995
+    },
+    {
+        "M": 512,
+        "N": 16384,
+        "K": 4096,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.162218
+    },
+    {
+        "M": 512,
+        "N": 3072,
+        "K": 3584,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.768440
+    },
+    {
+        "M": 512,
+        "N": 7168,
+        "K": 1536,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.914205
+    },
+    {
+        "M": 512,
+        "N": 7168,
+        "K": 7168,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.618755
+    },
+    {
+        "M": 2048,
+        "N": 512,
+        "K": 7168,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.906613
+    },
+    {
+        "M": 2048,
+        "N": 16384,
+        "K": 4096,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.646017
+    },
+    {
+        "M": 2048,
+        "N": 3072,
+        "K": 3584,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.276104
+    },
+    {
+        "M": 2048,
+        "N": 7168,
+        "K": 1536,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.722821
+    },
+    {
+        "M": 2048,
+        "N": 7168,
+        "K": 7168,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.089192
+    },
+    {
+        "M": 512,
+        "N": 10240,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.254746
+    },
+    {
+        "M": 512,
+        "N": 6144,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.693754
+    },
+    {
+        "M": 512,
+        "N": 17408,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.557882
+    },
+    {
+        "M": 512,
+        "N": 2304,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.403513
+    },
+    {
+        "M": 512,
+        "N": 1152,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.195141
+    },
+    {
+        "M": 512,
+        "N": 3456,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.230599
+    },
+    {
+        "M": 2048,
+        "N": 10240,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 113.237148
+    },
+    {
+        "M": 2048,
+        "N": 6144,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.569896
+    },
+    {
+        "M": 2048,
+        "N": 17408,
+        "K": 5120,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.323364
+    },
+    {
+        "M": 2048,
+        "N": 2304,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.672590
+    },
+    {
+        "M": 2048,
+        "N": 1152,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 87.878586
+    },
+    {
+        "M": 2048,
+        "N": 3456,
+        "K": 1152,
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.988925
+    }
+]

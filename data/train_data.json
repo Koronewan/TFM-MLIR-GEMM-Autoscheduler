@@ -1,0 +1,7002 @@
+[
+    {
+        "M": 1600,
+        "N": 1600,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.286715
+    },
+    {
+        "M": 1216,
+        "N": 1600,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.027168
+    },
+    {
+        "M": 1536,
+        "N": 1600,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.206314
+    },
+    {
+        "M": 1664,
+        "N": 1984,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.411324
+    },
+    {
+        "M": 12800,
+        "N": 8192,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.492750
+    },
+    {
+        "M": 1152,
+        "N": 14848,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.055759
+    },
+    {
+        "M": 1152,
+        "N": 1792,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.683471
+    },
+    {
+        "M": 9216,
+        "N": 14336,
+        "K": 16384,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 122.539413
+    },
+    {
+        "M": 2944,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.227963
+    },
+    {
+        "M": 2432,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.432507
+    },
+    {
+        "M": 11776,
+        "N": 14336,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.749008
+    },
+    {
+        "M": 2688,
+        "N": 2688,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.337099
+    },
+    {
+        "M": 8704,
+        "N": 1920,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.523863
+    },
+    {
+        "M": 3072,
+        "N": 11264,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.775853
+    },
+    {
+        "M": 9216,
+        "N": 7680,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.540285
+    },
+    {
+        "M": 15872,
+        "N": 1728,
+        "K": 2048,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.269086
+    },
+    {
+        "M": 1152,
+        "N": 1920,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.625586
+    },
+    {
+        "M": 3840,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.931657
+    },
+    {
+        "M": 1216,
+        "N": 1728,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.552825
+    },
+    {
+        "M": 4096,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.964500
+    },
+    {
+        "M": 10752,
+        "N": 9216,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.908595
+    },
+    {
+        "M": 3840,
+        "N": 5632,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.328294
+    },
+    {
+        "M": 1664,
+        "N": 192,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.682713
+    },
+    {
+        "M": 8192,
+        "N": 7680,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.944186
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.029128
+    },
+    {
+        "M": 1280,
+        "N": 1536,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.982401
+    },
+    {
+        "M": 2688,
+        "N": 9216,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 46.266107
+    },
+    {
+        "M": 3584,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.530816
+    },
+    {
+        "M": 4608,
+        "N": 15872,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.364096
+    },
+    {
+        "M": 2816,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.001945
+    },
+    {
+        "M": 7168,
+        "N": 12288,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.492910
+    },
+    {
+        "M": 3968,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.970764
+    },
+    {
+        "M": 2560,
+        "N": 9728,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 36.591671
+    },
+    {
+        "M": 3968,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.298202
+    },
+    {
+        "M": 1600,
+        "N": 832,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.967567
+    },
+    {
+        "M": 2560,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.474036
+    },
+    {
+        "M": 2560,
+        "N": 6656,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 29.102239
+    },
+    {
+        "M": 9728,
+        "N": 9728,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.684371
+    },
+    {
+        "M": 1600,
+        "N": 3968,
+        "K": 13824,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.543270
+    },
+    {
+        "M": 2816,
+        "N": 3840,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.369692
+    },
+    {
+        "M": 13824,
+        "N": 192,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.120853
+    },
+    {
+        "M": 13824,
+        "N": 9216,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.559271
+    },
+    {
+        "M": 1216,
+        "N": 1664,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.739975
+    },
+    {
+        "M": 11264,
+        "N": 4608,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.776024
+    },
+    {
+        "M": 7168,
+        "N": 12288,
+        "K": 11776,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.236176
+    },
+    {
+        "M": 14848,
+        "N": 10752,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.536151
+    },
+    {
+        "M": 9216,
+        "N": 5632,
+        "K": 11776,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.456583
+    },
+    {
+        "M": 6656,
+        "N": 9216,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.653738
+    },
+    {
+        "M": 1088,
+        "N": 1536,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 51.486563
+    },
+    {
+        "M": 1024,
+        "N": 1856,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.231726
+    },
+    {
+        "M": 12288,
+        "N": 5120,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.833108
+    },
+    {
+        "M": 15360,
+        "N": 4096,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.569617
+    },
+    {
+        "M": 3072,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.472176
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.479483
+    },
+    {
+        "M": 1536,
+        "N": 1984,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 66.474143
+    },
+    {
+        "M": 4608,
+        "N": 15872,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.846863
+    },
+    {
+        "M": 12288,
+        "N": 14848,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.529837
+    },
+    {
+        "M": 2816,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.907115
+    },
+    {
+        "M": 896,
+        "N": 1600,
+        "K": 8192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.167229
+    },
+    {
+        "M": 1216,
+        "N": 1536,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.202163
+    },
+    {
+        "M": 1664,
+        "N": 1728,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.972169
+    },
+    {
+        "M": 11776,
+        "N": 5632,
+        "K": 7680,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.028951
+    },
+    {
+        "M": 8704,
+        "N": 14336,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.312861
+    },
+    {
+        "M": 1600,
+        "N": 1792,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.257927
+    },
+    {
+        "M": 960,
+        "N": 1536,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.577841
+    },
+    {
+        "M": 128,
+        "N": 128,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 2.316929
+    },
+    {
+        "M": 2816,
+        "N": 12800,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 38.376151
+    },
+    {
+        "M": 3200,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.845349
+    },
+    {
+        "M": 3712,
+        "N": 3968,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.794634
+    },
+    {
+        "M": 3968,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.551004
+    },
+    {
+        "M": 1728,
+        "N": 1728,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.692012
+    },
+    {
+        "M": 2432,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.059982
+    },
+    {
+        "M": 1600,
+        "N": 1600,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.024661
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.405484
+    },
+    {
+        "M": 1152,
+        "N": 1856,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.884642
+    },
+    {
+        "M": 5120,
+        "N": 13824,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.129927
+    },
+    {
+        "M": 13824,
+        "N": 7680,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.543144
+    },
+    {
+        "M": 2944,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.703364
+    },
+    {
+        "M": 128,
+        "N": 15360,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.176843
+    },
+    {
+        "M": 896,
+        "N": 1920,
+        "K": 10752,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.210137
+    },
+    {
+        "M": 1664,
+        "N": 1664,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.799177
+    },
+    {
+        "M": 960,
+        "N": 1856,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.931950
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.141643
+    },
+    {
+        "M": 1216,
+        "N": 1536,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.336262
+    },
+    {
+        "M": 1216,
+        "N": 1536,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.638280
+    },
+    {
+        "M": 3968,
+        "N": 3968,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.336456
+    },
+    {
+        "M": 896,
+        "N": 1728,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.082877
+    },
+    {
+        "M": 14336,
+        "N": 14848,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.450609
+    },
+    {
+        "M": 11264,
+        "N": 8704,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.513173
+    },
+    {
+        "M": 3072,
+        "N": 11264,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 38.351906
+    },
+    {
+        "M": 1216,
+        "N": 1728,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.200411
+    },
+    {
+        "M": 2816,
+        "N": 128,
+        "K": 8704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.445830
+    },
+    {
+        "M": 15872,
+        "N": 7680,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.232059
+    },
+    {
+        "M": 4096,
+        "N": 8192,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.416571
+    },
+    {
+        "M": 2944,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.224721
+    },
+    {
+        "M": 11264,
+        "N": 128,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.451028
+    },
+    {
+        "M": 3072,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.407222
+    },
+    {
+        "M": 4096,
+        "N": 12800,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.573682
+    },
+    {
+        "M": 1152,
+        "N": 15360,
+        "K": 2944,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.431444
+    },
+    {
+        "M": 896,
+        "N": 1600,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.728857
+    },
+    {
+        "M": 12288,
+        "N": 9216,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.783329
+    },
+    {
+        "M": 16384,
+        "N": 10752,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.560576
+    },
+    {
+        "M": 14848,
+        "N": 15872,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.380168
+    },
+    {
+        "M": 128,
+        "N": 10752,
+        "K": 1856,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.307186
+    },
+    {
+        "M": 3456,
+        "N": 128,
+        "K": 6144,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.640798
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.454718
+    },
+    {
+        "M": 192,
+        "N": 7680,
+        "K": 3200,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 62.086739
+    },
+    {
+        "M": 896,
+        "N": 1984,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.110047
+    },
+    {
+        "M": 1024,
+        "N": 1984,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.231758
+    },
+    {
+        "M": 2944,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.699431
+    },
+    {
+        "M": 1408,
+        "N": 1600,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.138463
+    },
+    {
+        "M": 8192,
+        "N": 10752,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.876685
+    },
+    {
+        "M": 1152,
+        "N": 1984,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.331387
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.747951
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.061404
+    },
+    {
+        "M": 3200,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.142783
+    },
+    {
+        "M": 3456,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.592398
+    },
+    {
+        "M": 1152,
+        "N": 1920,
+        "K": 12288,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.747534
+    },
+    {
+        "M": 2688,
+        "N": 2688,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.087028
+    },
+    {
+        "M": 1600,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.368713
+    },
+    {
+        "M": 1088,
+        "N": 1728,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.013369
+    },
+    {
+        "M": 960,
+        "N": 9728,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.099405
+    },
+    {
+        "M": 832,
+        "N": 1728,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.469526
+    },
+    {
+        "M": 5632,
+        "N": 14336,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.028914
+    },
+    {
+        "M": 14336,
+        "N": 1728,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 83.925154
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.898613
+    },
+    {
+        "M": 3968,
+        "N": 6656,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.037527
+    },
+    {
+        "M": 2944,
+        "N": 3968,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.847406
+    },
+    {
+        "M": 1024,
+        "N": 1472,
+        "K": 9216,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 66.049520
+    },
+    {
+        "M": 8704,
+        "N": 15872,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.584400
+    },
+    {
+        "M": 3072,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.637325
+    },
+    {
+        "M": 1344,
+        "N": 1472,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.232681
+    },
+    {
+        "M": 7168,
+        "N": 13824,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.069186
+    },
+    {
+        "M": 1024,
+        "N": 1536,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.845373
+    },
+    {
+        "M": 13824,
+        "N": 15872,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.737106
+    },
+    {
+        "M": 8192,
+        "N": 7680,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.222660
+    },
+    {
+        "M": 6144,
+        "N": 9728,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.506996
+    },
+    {
+        "M": 1728,
+        "N": 1664,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.267436
+    },
+    {
+        "M": 1408,
+        "N": 15360,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.435218
+    },
+    {
+        "M": 12288,
+        "N": 8704,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.476812
+    },
+    {
+        "M": 2816,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.572738
+    },
+    {
+        "M": 6144,
+        "N": 4608,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.664958
+    },
+    {
+        "M": 3072,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.469413
+    },
+    {
+        "M": 3200,
+        "N": 13824,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.520995
+    },
+    {
+        "M": 3456,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.639782
+    },
+    {
+        "M": 7168,
+        "N": 8704,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.458105
+    },
+    {
+        "M": 3456,
+        "N": 12800,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.784341
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.952484
+    },
+    {
+        "M": 960,
+        "N": 2688,
+        "K": 10752,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.703335
+    },
+    {
+        "M": 960,
+        "N": 1472,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 62.325903
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.212738
+    },
+    {
+        "M": 1344,
+        "N": 832,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 68.461717
+    },
+    {
+        "M": 16384,
+        "N": 9728,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.694634
+    },
+    {
+        "M": 832,
+        "N": 1472,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.122387
+    },
+    {
+        "M": 4096,
+        "N": 1664,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.305255
+    },
+    {
+        "M": 1600,
+        "N": 1856,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.601100
+    },
+    {
+        "M": 11776,
+        "N": 1792,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.298049
+    },
+    {
+        "M": 2560,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.965508
+    },
+    {
+        "M": 2688,
+        "N": 11776,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.003993
+    },
+    {
+        "M": 1600,
+        "N": 1920,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 83.670344
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.001027
+    },
+    {
+        "M": 896,
+        "N": 1920,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.803561
+    },
+    {
+        "M": 1024,
+        "N": 1536,
+        "K": 384,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 52.139139
+    },
+    {
+        "M": 1344,
+        "N": 1536,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.030778
+    },
+    {
+        "M": 4608,
+        "N": 9216,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.065409
+    },
+    {
+        "M": 3968,
+        "N": 128,
+        "K": 13824,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.642296
+    },
+    {
+        "M": 12288,
+        "N": 3840,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 26.774052
+    },
+    {
+        "M": 3072,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.218920
+    },
+    {
+        "M": 1024,
+        "N": 1728,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.681389
+    },
+    {
+        "M": 4608,
+        "N": 13824,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.840488
+    },
+    {
+        "M": 13312,
+        "N": 11264,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.449277
+    },
+    {
+        "M": 3840,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.105439
+    },
+    {
+        "M": 11264,
+        "N": 15872,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.794398
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.166356
+    },
+    {
+        "M": 3712,
+        "N": 11264,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.650747
+    },
+    {
+        "M": 1600,
+        "N": 832,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 24.616238
+    },
+    {
+        "M": 9216,
+        "N": 9216,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.952955
+    },
+    {
+        "M": 832,
+        "N": 1856,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 68.925307
+    },
+    {
+        "M": 4096,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.884805
+    },
+    {
+        "M": 13824,
+        "N": 13312,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.690464
+    },
+    {
+        "M": 1536,
+        "N": 1536,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.489411
+    },
+    {
+        "M": 1664,
+        "N": 1664,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.389207
+    },
+    {
+        "M": 8192,
+        "N": 8192,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.615796
+    },
+    {
+        "M": 3328,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.790030
+    },
+    {
+        "M": 12800,
+        "N": 14848,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.386740
+    },
+    {
+        "M": 10240,
+        "N": 12288,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.398581
+    },
+    {
+        "M": 832,
+        "N": 832,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 43.114299
+    },
+    {
+        "M": 3968,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.602075
+    },
+    {
+        "M": 3584,
+        "N": 5632,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.357358
+    },
+    {
+        "M": 13824,
+        "N": 6656,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.383376
+    },
+    {
+        "M": 3968,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.917966
+    },
+    {
+        "M": 4096,
+        "N": 4608,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.136556
+    },
+    {
+        "M": 9728,
+        "N": 11264,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.711106
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.193535
+    },
+    {
+        "M": 14336,
+        "N": 128,
+        "K": 2048,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 72.808752
+    },
+    {
+        "M": 2944,
+        "N": 1600,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.260684
+    },
+    {
+        "M": 1024,
+        "N": 1536,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.530497
+    },
+    {
+        "M": 14336,
+        "N": 192,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.997467
+    },
+    {
+        "M": 2560,
+        "N": 5120,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.425340
+    },
+    {
+        "M": 3200,
+        "N": 14336,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 25.826996
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 110.664440
+    },
+    {
+        "M": 12800,
+        "N": 12800,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.006173
+    },
+    {
+        "M": 2816,
+        "N": 2688,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.724944
+    },
+    {
+        "M": 6144,
+        "N": 9216,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.876499
+    },
+    {
+        "M": 4096,
+        "N": 5120,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.363042
+    },
+    {
+        "M": 896,
+        "N": 1536,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.990923
+    },
+    {
+        "M": 3456,
+        "N": 128,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.514210
+    },
+    {
+        "M": 2560,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.873805
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.491843
+    },
+    {
+        "M": 1216,
+        "N": 15872,
+        "K": 2048,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.866543
+    },
+    {
+        "M": 16384,
+        "N": 1984,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 26.333857
+    },
+    {
+        "M": 14848,
+        "N": 6656,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.112892
+    },
+    {
+        "M": 1664,
+        "N": 1728,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.657968
+    },
+    {
+        "M": 16384,
+        "N": 10752,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.784996
+    },
+    {
+        "M": 2944,
+        "N": 13824,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.480248
+    },
+    {
+        "M": 16384,
+        "N": 2688,
+        "K": 1984,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.253718
+    },
+    {
+        "M": 4096,
+        "N": 6656,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.027472
+    },
+    {
+        "M": 832,
+        "N": 1792,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.074448
+    },
+    {
+        "M": 4096,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.779452
+    },
+    {
+        "M": 1024,
+        "N": 1920,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.930222
+    },
+    {
+        "M": 10240,
+        "N": 12288,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.889992
+    },
+    {
+        "M": 5120,
+        "N": 1536,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 49.513034
+    },
+    {
+        "M": 2560,
+        "N": 14848,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.680033
+    },
+    {
+        "M": 11264,
+        "N": 9216,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.919954
+    },
+    {
+        "M": 1152,
+        "N": 1728,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.382278
+    },
+    {
+        "M": 1536,
+        "N": 1728,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.278793
+    },
+    {
+        "M": 2944,
+        "N": 3968,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.024847
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.649680
+    },
+    {
+        "M": 832,
+        "N": 15872,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.319374
+    },
+    {
+        "M": 128,
+        "N": 14848,
+        "K": 2176,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.828613
+    },
+    {
+        "M": 11776,
+        "N": 6656,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.290105
+    },
+    {
+        "M": 2688,
+        "N": 192,
+        "K": 6656,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.499425
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.191367
+    },
+    {
+        "M": 15360,
+        "N": 128,
+        "K": 2560,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 72.199405
+    },
+    {
+        "M": 3840,
+        "N": 15872,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.824794
+    },
+    {
+        "M": 3200,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.626538
+    },
+    {
+        "M": 16384,
+        "N": 13312,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.852598
+    },
+    {
+        "M": 13312,
+        "N": 15360,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.701331
+    },
+    {
+        "M": 3840,
+        "N": 192,
+        "K": 16384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.994380
+    },
+    {
+        "M": 11264,
+        "N": 4608,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.526940
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.366193
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.041109
+    },
+    {
+        "M": 1664,
+        "N": 1984,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.769713
+    },
+    {
+        "M": 1472,
+        "N": 11776,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.864757
+    },
+    {
+        "M": 1408,
+        "N": 1920,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.749663
+    },
+    {
+        "M": 9728,
+        "N": 4096,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.680896
+    },
+    {
+        "M": 3840,
+        "N": 2688,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.625286
+    },
+    {
+        "M": 3584,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.861338
+    },
+    {
+        "M": 1216,
+        "N": 832,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.861397
+    },
+    {
+        "M": 4096,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.249767
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.224154
+    },
+    {
+        "M": 15360,
+        "N": 832,
+        "K": 2560,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.542987
+    },
+    {
+        "M": 3968,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 110.236051
+    },
+    {
+        "M": 7168,
+        "N": 15872,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.488381
+    },
+    {
+        "M": 1216,
+        "N": 1664,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.283677
+    },
+    {
+        "M": 3072,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.479243
+    },
+    {
+        "M": 1600,
+        "N": 1856,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.828570
+    },
+    {
+        "M": 4096,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.880364
+    },
+    {
+        "M": 2560,
+        "N": 3840,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.970437
+    },
+    {
+        "M": 9728,
+        "N": 9728,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.257223
+    },
+    {
+        "M": 4608,
+        "N": 10752,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.071527
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.934193
+    },
+    {
+        "M": 896,
+        "N": 832,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 46.648068
+    },
+    {
+        "M": 1536,
+        "N": 832,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 52.947161
+    },
+    {
+        "M": 3968,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.306896
+    },
+    {
+        "M": 1216,
+        "N": 1472,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.301891
+    },
+    {
+        "M": 2944,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.512530
+    },
+    {
+        "M": 896,
+        "N": 3840,
+        "K": 15872,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.652167
+    },
+    {
+        "M": 2688,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.724858
+    },
+    {
+        "M": 3072,
+        "N": 3968,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.134126
+    },
+    {
+        "M": 9728,
+        "N": 7680,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.431755
+    },
+    {
+        "M": 1728,
+        "N": 1728,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.640025
+    },
+    {
+        "M": 2560,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.506738
+    },
+    {
+        "M": 2560,
+        "N": 9216,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.164180
+    },
+    {
+        "M": 12800,
+        "N": 6656,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.143890
+    },
+    {
+        "M": 3968,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.893630
+    },
+    {
+        "M": 1536,
+        "N": 1600,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.740969
+    },
+    {
+        "M": 1344,
+        "N": 1984,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.842848
+    },
+    {
+        "M": 1600,
+        "N": 1728,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.696097
+    },
+    {
+        "M": 1472,
+        "N": 1536,
+        "K": 14848,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.445502
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.946953
+    },
+    {
+        "M": 1408,
+        "N": 9728,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.965786
+    },
+    {
+        "M": 192,
+        "N": 192,
+        "K": 320,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 5.543459
+    },
+    {
+        "M": 1024,
+        "N": 6656,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 42.202751
+    },
+    {
+        "M": 14336,
+        "N": 5632,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.240397
+    },
+    {
+        "M": 11776,
+        "N": 9728,
+        "K": 11776,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.641111
+    },
+    {
+        "M": 11776,
+        "N": 10752,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.759313
+    },
+    {
+        "M": 13312,
+        "N": 1600,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.196622
+    },
+    {
+        "M": 3200,
+        "N": 1792,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.191974
+    },
+    {
+        "M": 1728,
+        "N": 11264,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 44.343879
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.234865
+    },
+    {
+        "M": 3200,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.231855
+    },
+    {
+        "M": 1600,
+        "N": 8192,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.183472
+    },
+    {
+        "M": 8704,
+        "N": 6656,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.632600
+    },
+    {
+        "M": 15360,
+        "N": 14848,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.457218
+    },
+    {
+        "M": 1216,
+        "N": 1728,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.144426
+    },
+    {
+        "M": 14336,
+        "N": 11264,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.945942
+    },
+    {
+        "M": 1472,
+        "N": 1472,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.350775
+    },
+    {
+        "M": 14848,
+        "N": 11264,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.867476
+    },
+    {
+        "M": 1280,
+        "N": 128,
+        "K": 7680,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 30.852569
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.079038
+    },
+    {
+        "M": 832,
+        "N": 1728,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.743479
+    },
+    {
+        "M": 1536,
+        "N": 1792,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.131456
+    },
+    {
+        "M": 2432,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.014169
+    },
+    {
+        "M": 128,
+        "N": 8704,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 44.954877
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.023352
+    },
+    {
+        "M": 1152,
+        "N": 1472,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.280586
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.945974
+    },
+    {
+        "M": 15360,
+        "N": 3840,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.425707
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.804216
+    },
+    {
+        "M": 14848,
+        "N": 6656,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.814054
+    },
+    {
+        "M": 1088,
+        "N": 1856,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.940586
+    },
+    {
+        "M": 8704,
+        "N": 8704,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.794820
+    },
+    {
+        "M": 2688,
+        "N": 1728,
+        "K": 15360,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.394359
+    },
+    {
+        "M": 3200,
+        "N": 14336,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.953888
+    },
+    {
+        "M": 1024,
+        "N": 10752,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.455705
+    },
+    {
+        "M": 128,
+        "N": 6656,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 51.634424
+    },
+    {
+        "M": 1344,
+        "N": 1664,
+        "K": 14848,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.164507
+    },
+    {
+        "M": 13312,
+        "N": 8704,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.042909
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.290649
+    },
+    {
+        "M": 9216,
+        "N": 6656,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.057903
+    },
+    {
+        "M": 1216,
+        "N": 1984,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.682384
+    },
+    {
+        "M": 1600,
+        "N": 1664,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.543685
+    },
+    {
+        "M": 896,
+        "N": 4096,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.376071
+    },
+    {
+        "M": 10240,
+        "N": 5120,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.146271
+    },
+    {
+        "M": 8192,
+        "N": 7680,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.443919
+    },
+    {
+        "M": 5632,
+        "N": 192,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.507519
+    },
+    {
+        "M": 1280,
+        "N": 1536,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.534876
+    },
+    {
+        "M": 9216,
+        "N": 11776,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.725717
+    },
+    {
+        "M": 6656,
+        "N": 14848,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.222190
+    },
+    {
+        "M": 9216,
+        "N": 5632,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.225718
+    },
+    {
+        "M": 1728,
+        "N": 1920,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.177558
+    },
+    {
+        "M": 1280,
+        "N": 1856,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.737513
+    },
+    {
+        "M": 4096,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.458583
+    },
+    {
+        "M": 1280,
+        "N": 1792,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.947620
+    },
+    {
+        "M": 896,
+        "N": 832,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 52.191738
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.659012
+    },
+    {
+        "M": 3200,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.629063
+    },
+    {
+        "M": 1152,
+        "N": 11776,
+        "K": 2304,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.787497
+    },
+    {
+        "M": 12800,
+        "N": 128,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 49.523426
+    },
+    {
+        "M": 3584,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.895399
+    },
+    {
+        "M": 1344,
+        "N": 1728,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.182013
+    },
+    {
+        "M": 1408,
+        "N": 832,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.104809
+    },
+    {
+        "M": 960,
+        "N": 11264,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.975670
+    },
+    {
+        "M": 1664,
+        "N": 1728,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.285881
+    },
+    {
+        "M": 3456,
+        "N": 8704,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.238312
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.322482
+    },
+    {
+        "M": 3456,
+        "N": 15360,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.368395
+    },
+    {
+        "M": 128,
+        "N": 1536,
+        "K": 6656,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 49.659338
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.275194
+    },
+    {
+        "M": 832,
+        "N": 1792,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.706428
+    },
+    {
+        "M": 1536,
+        "N": 1920,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.245713
+    },
+    {
+        "M": 1664,
+        "N": 832,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.813967
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.620339
+    },
+    {
+        "M": 1664,
+        "N": 15872,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.787480
+    },
+    {
+        "M": 1024,
+        "N": 1984,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.456958
+    },
+    {
+        "M": 960,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.434043
+    },
+    {
+        "M": 1344,
+        "N": 1856,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.532555
+    },
+    {
+        "M": 832,
+        "N": 1472,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.238223
+    },
+    {
+        "M": 14336,
+        "N": 4608,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.699010
+    },
+    {
+        "M": 1216,
+        "N": 12800,
+        "K": 2560,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.835525
+    },
+    {
+        "M": 1536,
+        "N": 832,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 49.329871
+    },
+    {
+        "M": 4608,
+        "N": 13824,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.342252
+    },
+    {
+        "M": 1024,
+        "N": 1728,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.601048
+    },
+    {
+        "M": 128,
+        "N": 11264,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.894125
+    },
+    {
+        "M": 1408,
+        "N": 832,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 68.542636
+    },
+    {
+        "M": 7680,
+        "N": 12800,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.064172
+    },
+    {
+        "M": 8192,
+        "N": 10752,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.639323
+    },
+    {
+        "M": 12800,
+        "N": 1792,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 45.494188
+    },
+    {
+        "M": 8704,
+        "N": 14336,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.143065
+    },
+    {
+        "M": 832,
+        "N": 1664,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.854854
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.379233
+    },
+    {
+        "M": 15872,
+        "N": 192,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.262229
+    },
+    {
+        "M": 6656,
+        "N": 2688,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 36.247836
+    },
+    {
+        "M": 4608,
+        "N": 7680,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.738606
+    },
+    {
+        "M": 896,
+        "N": 1472,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.204636
+    },
+    {
+        "M": 1536,
+        "N": 1792,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.947313
+    },
+    {
+        "M": 11264,
+        "N": 1728,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 66.036276
+    },
+    {
+        "M": 4096,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.937585
+    },
+    {
+        "M": 16384,
+        "N": 5632,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.714198
+    },
+    {
+        "M": 960,
+        "N": 1536,
+        "K": 15360,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.934752
+    },
+    {
+        "M": 10240,
+        "N": 4608,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.293804
+    },
+    {
+        "M": 16384,
+        "N": 15872,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.840495
+    },
+    {
+        "M": 11776,
+        "N": 9728,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.545025
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.804276
+    },
+    {
+        "M": 3072,
+        "N": 128,
+        "K": 16384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.995071
+    },
+    {
+        "M": 10752,
+        "N": 9216,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.256736
+    },
+    {
+        "M": 11264,
+        "N": 14336,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.862623
+    },
+    {
+        "M": 7168,
+        "N": 15360,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.953989
+    },
+    {
+        "M": 960,
+        "N": 1472,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.898415
+    },
+    {
+        "M": 1344,
+        "N": 9216,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.000353
+    },
+    {
+        "M": 9728,
+        "N": 12800,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.058649
+    },
+    {
+        "M": 3072,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.696675
+    },
+    {
+        "M": 1600,
+        "N": 1856,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.691153
+    },
+    {
+        "M": 7168,
+        "N": 8192,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 117.876405
+    },
+    {
+        "M": 1600,
+        "N": 1664,
+        "K": 13824,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.008467
+    },
+    {
+        "M": 960,
+        "N": 1664,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.997337
+    },
+    {
+        "M": 13312,
+        "N": 5632,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.695189
+    },
+    {
+        "M": 1216,
+        "N": 11776,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.029615
+    },
+    {
+        "M": 12288,
+        "N": 1536,
+        "K": 3072,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.772217
+    },
+    {
+        "M": 3328,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.245046
+    },
+    {
+        "M": 960,
+        "N": 14848,
+        "K": 3072,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.537491
+    },
+    {
+        "M": 3712,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.168682
+    },
+    {
+        "M": 15872,
+        "N": 9216,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.389023
+    },
+    {
+        "M": 3840,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.786068
+    },
+    {
+        "M": 3584,
+        "N": 14848,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 39.698049
+    },
+    {
+        "M": 1152,
+        "N": 1728,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.915260
+    },
+    {
+        "M": 1088,
+        "N": 1984,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.846605
+    },
+    {
+        "M": 1536,
+        "N": 1472,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.349329
+    },
+    {
+        "M": 2944,
+        "N": 15872,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.293696
+    },
+    {
+        "M": 2816,
+        "N": 4096,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.594502
+    },
+    {
+        "M": 12800,
+        "N": 11264,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.844485
+    },
+    {
+        "M": 13824,
+        "N": 1728,
+        "K": 2176,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.478014
+    },
+    {
+        "M": 3328,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.865819
+    },
+    {
+        "M": 1280,
+        "N": 1664,
+        "K": 14848,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.631727
+    },
+    {
+        "M": 832,
+        "N": 1792,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.811406
+    },
+    {
+        "M": 5632,
+        "N": 4608,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.831714
+    },
+    {
+        "M": 4096,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.810172
+    },
+    {
+        "M": 12288,
+        "N": 8192,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.680378
+    },
+    {
+        "M": 1664,
+        "N": 1792,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.289808
+    },
+    {
+        "M": 4096,
+        "N": 5632,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.192247
+    },
+    {
+        "M": 11776,
+        "N": 12800,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.606100
+    },
+    {
+        "M": 192,
+        "N": 5120,
+        "K": 2048,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.147979
+    },
+    {
+        "M": 14336,
+        "N": 15872,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.914627
+    },
+    {
+        "M": 960,
+        "N": 1472,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.818732
+    },
+    {
+        "M": 1408,
+        "N": 1984,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.209494
+    },
+    {
+        "M": 960,
+        "N": 1984,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 72.711600
+    },
+    {
+        "M": 3328,
+        "N": 3968,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.786092
+    },
+    {
+        "M": 1664,
+        "N": 5120,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.104618
+    },
+    {
+        "M": 4608,
+        "N": 14848,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.655648
+    },
+    {
+        "M": 12288,
+        "N": 2688,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 36.683178
+    },
+    {
+        "M": 1536,
+        "N": 1664,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.959722
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.205290
+    },
+    {
+        "M": 10752,
+        "N": 10752,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.782285
+    },
+    {
+        "M": 7680,
+        "N": 128,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.093331
+    },
+    {
+        "M": 896,
+        "N": 1792,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.948451
+    },
+    {
+        "M": 3456,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.825004
+    },
+    {
+        "M": 3200,
+        "N": 10752,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.695266
+    },
+    {
+        "M": 3328,
+        "N": 6656,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 25.858653
+    },
+    {
+        "M": 3328,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.551324
+    },
+    {
+        "M": 1280,
+        "N": 1664,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.846599
+    },
+    {
+        "M": 2560,
+        "N": 3968,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.389367
+    },
+    {
+        "M": 2560,
+        "N": 5120,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 43.599835
+    },
+    {
+        "M": 1024,
+        "N": 1920,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.671215
+    },
+    {
+        "M": 1472,
+        "N": 832,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.360441
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.475699
+    },
+    {
+        "M": 1152,
+        "N": 1600,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.153489
+    },
+    {
+        "M": 3200,
+        "N": 4096,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.007947
+    },
+    {
+        "M": 14848,
+        "N": 9216,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.068511
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.519599
+    },
+    {
+        "M": 896,
+        "N": 13824,
+        "K": 1984,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.591929
+    },
+    {
+        "M": 11264,
+        "N": 6656,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.089191
+    },
+    {
+        "M": 9216,
+        "N": 8704,
+        "K": 16384,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.880931
+    },
+    {
+        "M": 1280,
+        "N": 1536,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.892304
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.863008
+    },
+    {
+        "M": 128,
+        "N": 5632,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 28.644874
+    },
+    {
+        "M": 1088,
+        "N": 832,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.786112
+    },
+    {
+        "M": 5120,
+        "N": 14336,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.700723
+    },
+    {
+        "M": 3840,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.183167
+    },
+    {
+        "M": 3712,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.376405
+    },
+    {
+        "M": 4608,
+        "N": 8192,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.837256
+    },
+    {
+        "M": 6656,
+        "N": 6656,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.846700
+    },
+    {
+        "M": 896,
+        "N": 1664,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.935958
+    },
+    {
+        "M": 9216,
+        "N": 14848,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.520185
+    },
+    {
+        "M": 1280,
+        "N": 1984,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.353902
+    },
+    {
+        "M": 7680,
+        "N": 13824,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.094175
+    },
+    {
+        "M": 6656,
+        "N": 192,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 23.545868
+    },
+    {
+        "M": 1728,
+        "N": 1664,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.817910
+    },
+    {
+        "M": 960,
+        "N": 7680,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.340776
+    },
+    {
+        "M": 14848,
+        "N": 6656,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.622601
+    },
+    {
+        "M": 7168,
+        "N": 192,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 23.966147
+    },
+    {
+        "M": 8704,
+        "N": 15360,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.310083
+    },
+    {
+        "M": 6144,
+        "N": 11776,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.184994
+    },
+    {
+        "M": 1280,
+        "N": 1728,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.658391
+    },
+    {
+        "M": 6656,
+        "N": 15360,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.761651
+    },
+    {
+        "M": 3968,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.150008
+    },
+    {
+        "M": 1408,
+        "N": 1792,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.507374
+    },
+    {
+        "M": 15872,
+        "N": 9728,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.982219
+    },
+    {
+        "M": 5632,
+        "N": 14848,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.199800
+    },
+    {
+        "M": 1152,
+        "N": 1728,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.543954
+    },
+    {
+        "M": 15872,
+        "N": 14336,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.902876
+    },
+    {
+        "M": 8192,
+        "N": 3840,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.106135
+    },
+    {
+        "M": 1152,
+        "N": 1536,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.803296
+    },
+    {
+        "M": 8704,
+        "N": 8704,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.193406
+    },
+    {
+        "M": 2688,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.730867
+    },
+    {
+        "M": 11776,
+        "N": 4608,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.470768
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.633441
+    },
+    {
+        "M": 16384,
+        "N": 4608,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.012870
+    },
+    {
+        "M": 4096,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.316802
+    },
+    {
+        "M": 10752,
+        "N": 1536,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 48.026382
+    },
+    {
+        "M": 1024,
+        "N": 1536,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.534265
+    },
+    {
+        "M": 3200,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.338982
+    },
+    {
+        "M": 1280,
+        "N": 1472,
+        "K": 384,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 51.038194
+    },
+    {
+        "M": 1280,
+        "N": 1856,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.849358
+    },
+    {
+        "M": 896,
+        "N": 832,
+        "K": 13824,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.428109
+    },
+    {
+        "M": 6656,
+        "N": 14336,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.902873
+    },
+    {
+        "M": 9216,
+        "N": 14848,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.330245
+    },
+    {
+        "M": 1728,
+        "N": 1856,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.548171
+    },
+    {
+        "M": 3328,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.525051
+    },
+    {
+        "M": 1408,
+        "N": 1728,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.505709
+    },
+    {
+        "M": 832,
+        "N": 1536,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.084172
+    },
+    {
+        "M": 3968,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.998925
+    },
+    {
+        "M": 12800,
+        "N": 4608,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.474829
+    },
+    {
+        "M": 10240,
+        "N": 14336,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.466139
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.730300
+    },
+    {
+        "M": 1024,
+        "N": 5632,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.743069
+    },
+    {
+        "M": 3200,
+        "N": 128,
+        "K": 12288,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.762077
+    },
+    {
+        "M": 7680,
+        "N": 15360,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.956120
+    },
+    {
+        "M": 3456,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.963605
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.957419
+    },
+    {
+        "M": 6656,
+        "N": 9728,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.172941
+    },
+    {
+        "M": 832,
+        "N": 11264,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.780856
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.204292
+    },
+    {
+        "M": 1216,
+        "N": 832,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.789978
+    },
+    {
+        "M": 9216,
+        "N": 5120,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.735891
+    },
+    {
+        "M": 128,
+        "N": 15872,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.451745
+    },
+    {
+        "M": 1280,
+        "N": 1472,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.332111
+    },
+    {
+        "M": 14336,
+        "N": 9216,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.229546
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.153184
+    },
+    {
+        "M": 7168,
+        "N": 13312,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.704358
+    },
+    {
+        "M": 3968,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.445239
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.865186
+    },
+    {
+        "M": 4096,
+        "N": 1536,
+        "K": 12800,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 110.371577
+    },
+    {
+        "M": 3456,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.327811
+    },
+    {
+        "M": 13824,
+        "N": 15872,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.558652
+    },
+    {
+        "M": 1664,
+        "N": 1984,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.130034
+    },
+    {
+        "M": 4608,
+        "N": 10752,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.892454
+    },
+    {
+        "M": 192,
+        "N": 14848,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.552910
+    },
+    {
+        "M": 960,
+        "N": 1472,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.162461
+    },
+    {
+        "M": 10752,
+        "N": 4608,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.643991
+    },
+    {
+        "M": 1472,
+        "N": 832,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.463148
+    },
+    {
+        "M": 1152,
+        "N": 1600,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 52.512821
+    },
+    {
+        "M": 3840,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.995830
+    },
+    {
+        "M": 15360,
+        "N": 7680,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.095237
+    },
+    {
+        "M": 1600,
+        "N": 1792,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.262198
+    },
+    {
+        "M": 3840,
+        "N": 2688,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.719314
+    },
+    {
+        "M": 15872,
+        "N": 6656,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.525649
+    },
+    {
+        "M": 8192,
+        "N": 13312,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.611465
+    },
+    {
+        "M": 3328,
+        "N": 1728,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.337391
+    },
+    {
+        "M": 1216,
+        "N": 1536,
+        "K": 11776,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.919022
+    },
+    {
+        "M": 10240,
+        "N": 13824,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.068069
+    },
+    {
+        "M": 15360,
+        "N": 1856,
+        "K": 3072,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.490149
+    },
+    {
+        "M": 1536,
+        "N": 8704,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.158427
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.890799
+    },
+    {
+        "M": 3200,
+        "N": 8192,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 25.826994
+    },
+    {
+        "M": 3584,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.788454
+    },
+    {
+        "M": 128,
+        "N": 8704,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.782147
+    },
+    {
+        "M": 2816,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.468545
+    },
+    {
+        "M": 16384,
+        "N": 13824,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 122.035202
+    },
+    {
+        "M": 8192,
+        "N": 15872,
+        "K": 16384,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.711945
+    },
+    {
+        "M": 5632,
+        "N": 7680,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.078261
+    },
+    {
+        "M": 3200,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.616775
+    },
+    {
+        "M": 12288,
+        "N": 12288,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.010146
+    },
+    {
+        "M": 3712,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.783926
+    },
+    {
+        "M": 2432,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.744307
+    },
+    {
+        "M": 6656,
+        "N": 14336,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.126558
+    },
+    {
+        "M": 1600,
+        "N": 1792,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.535493
+    },
+    {
+        "M": 1536,
+        "N": 5632,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.173794
+    },
+    {
+        "M": 4096,
+        "N": 12800,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.047202
+    },
+    {
+        "M": 2816,
+        "N": 2688,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.508250
+    },
+    {
+        "M": 4096,
+        "N": 3840,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.894798
+    },
+    {
+        "M": 1664,
+        "N": 13312,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 35.886867
+    },
+    {
+        "M": 2816,
+        "N": 13824,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.535689
+    },
+    {
+        "M": 1024,
+        "N": 15872,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.361079
+    },
+    {
+        "M": 3200,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.814269
+    },
+    {
+        "M": 3840,
+        "N": 7680,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.023082
+    },
+    {
+        "M": 1152,
+        "N": 1600,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.657528
+    },
+    {
+        "M": 14336,
+        "N": 192,
+        "K": 2560,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.347647
+    },
+    {
+        "M": 1472,
+        "N": 15360,
+        "K": 3072,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.605000
+    },
+    {
+        "M": 1408,
+        "N": 1472,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 51.976825
+    },
+    {
+        "M": 15872,
+        "N": 8192,
+        "K": 9216,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.467000
+    },
+    {
+        "M": 3968,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.621838
+    },
+    {
+        "M": 13312,
+        "N": 11264,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.656295
+    },
+    {
+        "M": 10240,
+        "N": 128,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.078818
+    },
+    {
+        "M": 832,
+        "N": 832,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 45.189697
+    },
+    {
+        "M": 9728,
+        "N": 6656,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.871440
+    },
+    {
+        "M": 1664,
+        "N": 832,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.188902
+    },
+    {
+        "M": 11776,
+        "N": 8704,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.988171
+    },
+    {
+        "M": 7680,
+        "N": 2688,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.867350
+    },
+    {
+        "M": 2688,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.608882
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.154579
+    },
+    {
+        "M": 4096,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.865088
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.564404
+    },
+    {
+        "M": 3328,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.403066
+    },
+    {
+        "M": 14848,
+        "N": 10752,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.944904
+    },
+    {
+        "M": 1408,
+        "N": 14848,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.718087
+    },
+    {
+        "M": 896,
+        "N": 13824,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.261058
+    },
+    {
+        "M": 1472,
+        "N": 1856,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.769915
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.296483
+    },
+    {
+        "M": 960,
+        "N": 1984,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.536233
+    },
+    {
+        "M": 1664,
+        "N": 1600,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.620595
+    },
+    {
+        "M": 14848,
+        "N": 9216,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.206481
+    },
+    {
+        "M": 1536,
+        "N": 8704,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.782496
+    },
+    {
+        "M": 192,
+        "N": 2688,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.244041
+    },
+    {
+        "M": 1024,
+        "N": 1472,
+        "K": 12288,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 66.845361
+    },
+    {
+        "M": 1024,
+        "N": 1600,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.354572
+    },
+    {
+        "M": 4096,
+        "N": 15872,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.335647
+    },
+    {
+        "M": 1024,
+        "N": 832,
+        "K": 9728,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.790144
+    },
+    {
+        "M": 6144,
+        "N": 11776,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.289986
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.535104
+    },
+    {
+        "M": 2944,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.928084
+    },
+    {
+        "M": 4608,
+        "N": 11776,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.503638
+    },
+    {
+        "M": 1472,
+        "N": 1600,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.538934
+    },
+    {
+        "M": 960,
+        "N": 3968,
+        "K": 13312,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.427101
+    },
+    {
+        "M": 3968,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.624836
+    },
+    {
+        "M": 2688,
+        "N": 1664,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.284715
+    },
+    {
+        "M": 1536,
+        "N": 1792,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.602513
+    },
+    {
+        "M": 3968,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.544405
+    },
+    {
+        "M": 7168,
+        "N": 5632,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.510750
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.811389
+    },
+    {
+        "M": 11776,
+        "N": 12800,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.838038
+    },
+    {
+        "M": 2432,
+        "N": 832,
+        "K": 11776,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.408429
+    },
+    {
+        "M": 3968,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.094703
+    },
+    {
+        "M": 1344,
+        "N": 1984,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.633592
+    },
+    {
+        "M": 192,
+        "N": 11776,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 62.300585
+    },
+    {
+        "M": 1472,
+        "N": 1536,
+        "K": 384,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.673400
+    },
+    {
+        "M": 1024,
+        "N": 1984,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.140762
+    },
+    {
+        "M": 1664,
+        "N": 1728,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.576044
+    },
+    {
+        "M": 4608,
+        "N": 4608,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 116.682792
+    },
+    {
+        "M": 1664,
+        "N": 1664,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 62.492442
+    },
+    {
+        "M": 2816,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.792988
+    },
+    {
+        "M": 9216,
+        "N": 7680,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.226760
+    },
+    {
+        "M": 11776,
+        "N": 4608,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.289099
+    },
+    {
+        "M": 1728,
+        "N": 1536,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.575012
+    },
+    {
+        "M": 3072,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.822658
+    },
+    {
+        "M": 3584,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.315915
+    },
+    {
+        "M": 13312,
+        "N": 8192,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.557271
+    },
+    {
+        "M": 11776,
+        "N": 832,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.445629
+    },
+    {
+        "M": 2944,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.752330
+    },
+    {
+        "M": 11776,
+        "N": 1920,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.593187
+    },
+    {
+        "M": 3968,
+        "N": 4096,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.485130
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.293403
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.501963
+    },
+    {
+        "M": 13824,
+        "N": 11776,
+        "K": 11776,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.026570
+    },
+    {
+        "M": 4608,
+        "N": 5632,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 113.257792
+    },
+    {
+        "M": 3584,
+        "N": 15360,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 25.833056
+    },
+    {
+        "M": 2560,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.896143
+    },
+    {
+        "M": 1536,
+        "N": 1664,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.507721
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.782610
+    },
+    {
+        "M": 4096,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.162924
+    },
+    {
+        "M": 5120,
+        "N": 4608,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 113.592149
+    },
+    {
+        "M": 9216,
+        "N": 4608,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.988710
+    },
+    {
+        "M": 9728,
+        "N": 15872,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.163510
+    },
+    {
+        "M": 9216,
+        "N": 10752,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.911275
+    },
+    {
+        "M": 1152,
+        "N": 13312,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.345983
+    },
+    {
+        "M": 3712,
+        "N": 832,
+        "K": 15872,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.942674
+    },
+    {
+        "M": 2560,
+        "N": 1600,
+        "K": 12800,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.556334
+    },
+    {
+        "M": 2816,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.303339
+    },
+    {
+        "M": 1472,
+        "N": 832,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.021879
+    },
+    {
+        "M": 6144,
+        "N": 11776,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.377958
+    },
+    {
+        "M": 3328,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.942831
+    },
+    {
+        "M": 2816,
+        "N": 2688,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.540828
+    },
+    {
+        "M": 128,
+        "N": 4096,
+        "K": 15872,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.899529
+    },
+    {
+        "M": 832,
+        "N": 1600,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 49.020024
+    },
+    {
+        "M": 1216,
+        "N": 4096,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.706222
+    },
+    {
+        "M": 1088,
+        "N": 1856,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.983704
+    },
+    {
+        "M": 3328,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.781108
+    },
+    {
+        "M": 4096,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.093426
+    },
+    {
+        "M": 2688,
+        "N": 128,
+        "K": 15872,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 87.403712
+    },
+    {
+        "M": 1280,
+        "N": 1792,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.839275
+    },
+    {
+        "M": 6144,
+        "N": 4096,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.539000
+    },
+    {
+        "M": 10752,
+        "N": 12800,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.398936
+    },
+    {
+        "M": 7680,
+        "N": 7680,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.426869
+    },
+    {
+        "M": 2432,
+        "N": 15872,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 50.082004
+    },
+    {
+        "M": 1088,
+        "N": 1920,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.284320
+    },
+    {
+        "M": 1344,
+        "N": 1856,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.957592
+    },
+    {
+        "M": 15360,
+        "N": 1600,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.887151
+    },
+    {
+        "M": 896,
+        "N": 9216,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.352096
+    },
+    {
+        "M": 1664,
+        "N": 1600,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.153490
+    },
+    {
+        "M": 16384,
+        "N": 9728,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.687264
+    },
+    {
+        "M": 1728,
+        "N": 1600,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.823256
+    },
+    {
+        "M": 1728,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.131682
+    },
+    {
+        "M": 7168,
+        "N": 7680,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.847024
+    },
+    {
+        "M": 960,
+        "N": 15360,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 39.799190
+    },
+    {
+        "M": 1600,
+        "N": 8704,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.915799
+    },
+    {
+        "M": 3072,
+        "N": 4096,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.368458
+    },
+    {
+        "M": 13312,
+        "N": 1472,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.347577
+    },
+    {
+        "M": 7168,
+        "N": 15872,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.529964
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.982212
+    },
+    {
+        "M": 1664,
+        "N": 11264,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.299729
+    },
+    {
+        "M": 5120,
+        "N": 4096,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 115.449161
+    },
+    {
+        "M": 2688,
+        "N": 11264,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.889630
+    },
+    {
+        "M": 896,
+        "N": 1664,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.840597
+    },
+    {
+        "M": 1344,
+        "N": 4096,
+        "K": 14848,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.313414
+    },
+    {
+        "M": 960,
+        "N": 128,
+        "K": 10752,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 46.600091
+    },
+    {
+        "M": 1664,
+        "N": 832,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.159334
+    },
+    {
+        "M": 14848,
+        "N": 12288,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.753072
+    },
+    {
+        "M": 3200,
+        "N": 8704,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 45.571614
+    },
+    {
+        "M": 1536,
+        "N": 8192,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.687542
+    },
+    {
+        "M": 3328,
+        "N": 10752,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 38.743288
+    },
+    {
+        "M": 3968,
+        "N": 2688,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.137615
+    },
+    {
+        "M": 2816,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.773787
+    },
+    {
+        "M": 1472,
+        "N": 1856,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.806385
+    },
+    {
+        "M": 1280,
+        "N": 1984,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.895068
+    },
+    {
+        "M": 2560,
+        "N": 2688,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.501164
+    },
+    {
+        "M": 1280,
+        "N": 1856,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.197687
+    },
+    {
+        "M": 832,
+        "N": 14848,
+        "K": 1920,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.227276
+    },
+    {
+        "M": 1600,
+        "N": 832,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.949730
+    },
+    {
+        "M": 832,
+        "N": 14336,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.996276
+    },
+    {
+        "M": 2432,
+        "N": 128,
+        "K": 15360,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.604170
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.535254
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.605613
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.038127
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.086855
+    },
+    {
+        "M": 960,
+        "N": 1664,
+        "K": 15360,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.400882
+    },
+    {
+        "M": 2944,
+        "N": 2688,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.816815
+    },
+    {
+        "M": 4096,
+        "N": 2688,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.791142
+    },
+    {
+        "M": 1536,
+        "N": 1472,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.358970
+    },
+    {
+        "M": 9728,
+        "N": 12800,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.942544
+    },
+    {
+        "M": 7168,
+        "N": 10752,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.986433
+    },
+    {
+        "M": 1088,
+        "N": 1600,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.508238
+    },
+    {
+        "M": 1472,
+        "N": 1600,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.758210
+    },
+    {
+        "M": 3584,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.098656
+    },
+    {
+        "M": 13312,
+        "N": 15872,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.391526
+    },
+    {
+        "M": 10752,
+        "N": 1472,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.501225
+    },
+    {
+        "M": 7168,
+        "N": 10752,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.862171
+    },
+    {
+        "M": 13824,
+        "N": 14336,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.650631
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.462924
+    },
+    {
+        "M": 2560,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.492330
+    },
+    {
+        "M": 3584,
+        "N": 6656,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.956317
+    },
+    {
+        "M": 3456,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.254988
+    },
+    {
+        "M": 7168,
+        "N": 7680,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.224460
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.369808
+    },
+    {
+        "M": 2432,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.871685
+    },
+    {
+        "M": 7680,
+        "N": 12800,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.250854
+    },
+    {
+        "M": 3968,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.412229
+    },
+    {
+        "M": 3840,
+        "N": 3968,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.054295
+    },
+    {
+        "M": 3712,
+        "N": 11264,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.119862
+    },
+    {
+        "M": 2560,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.220648
+    },
+    {
+        "M": 10240,
+        "N": 1792,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.638286
+    },
+    {
+        "M": 2688,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.303394
+    },
+    {
+        "M": 1280,
+        "N": 11776,
+        "K": 1984,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.407560
+    },
+    {
+        "M": 896,
+        "N": 1984,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.522160
+    },
+    {
+        "M": 6656,
+        "N": 8704,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.590709
+    },
+    {
+        "M": 8192,
+        "N": 14336,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.971984
+    },
+    {
+        "M": 1216,
+        "N": 832,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.531360
+    },
+    {
+        "M": 12800,
+        "N": 8704,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.951120
+    },
+    {
+        "M": 960,
+        "N": 8192,
+        "K": 2944,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 83.277790
+    },
+    {
+        "M": 1600,
+        "N": 1600,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.819436
+    },
+    {
+        "M": 14336,
+        "N": 832,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.351236
+    },
+    {
+        "M": 3200,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.423984
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.248812
+    },
+    {
+        "M": 1280,
+        "N": 1984,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.812528
+    },
+    {
+        "M": 2944,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.185389
+    },
+    {
+        "M": 1600,
+        "N": 1920,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.010941
+    },
+    {
+        "M": 16384,
+        "N": 15872,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.855053
+    },
+    {
+        "M": 14848,
+        "N": 9216,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.015719
+    },
+    {
+        "M": 3584,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.057448
+    },
+    {
+        "M": 1408,
+        "N": 1792,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.794160
+    },
+    {
+        "M": 1728,
+        "N": 1856,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 86.862364
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.904972
+    },
+    {
+        "M": 3328,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.274339
+    },
+    {
+        "M": 1024,
+        "N": 128,
+        "K": 4608,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.540593
+    },
+    {
+        "M": 1600,
+        "N": 1984,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 72.111310
+    },
+    {
+        "M": 2944,
+        "N": 4096,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.456465
+    },
+    {
+        "M": 7168,
+        "N": 14336,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.198251
+    },
+    {
+        "M": 3840,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.711146
+    },
+    {
+        "M": 1408,
+        "N": 1728,
+        "K": 14848,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.814568
+    },
+    {
+        "M": 1024,
+        "N": 1664,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.720838
+    },
+    {
+        "M": 12288,
+        "N": 9728,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.415773
+    },
+    {
+        "M": 1344,
+        "N": 832,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.148629
+    },
+    {
+        "M": 15872,
+        "N": 3968,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.929733
+    },
+    {
+        "M": 2432,
+        "N": 2688,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.074765
+    },
+    {
+        "M": 12288,
+        "N": 4096,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.316084
+    },
+    {
+        "M": 3712,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.498015
+    },
+    {
+        "M": 2560,
+        "N": 2688,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.302357
+    },
+    {
+        "M": 1280,
+        "N": 1856,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.655660
+    },
+    {
+        "M": 1408,
+        "N": 1664,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.213825
+    },
+    {
+        "M": 1472,
+        "N": 1536,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.717181
+    },
+    {
+        "M": 832,
+        "N": 1472,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.037522
+    },
+    {
+        "M": 5632,
+        "N": 6656,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 117.164198
+    },
+    {
+        "M": 2944,
+        "N": 7680,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 45.665073
+    },
+    {
+        "M": 7168,
+        "N": 13312,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.299724
+    },
+    {
+        "M": 1344,
+        "N": 1920,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.728859
+    },
+    {
+        "M": 1536,
+        "N": 1536,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.269403
+    },
+    {
+        "M": 896,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 75.047517
+    },
+    {
+        "M": 13312,
+        "N": 14848,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.130214
+    },
+    {
+        "M": 4608,
+        "N": 1856,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.085166
+    },
+    {
+        "M": 896,
+        "N": 1984,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 72.963820
+    },
+    {
+        "M": 13312,
+        "N": 15360,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.568515
+    },
+    {
+        "M": 3968,
+        "N": 6656,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.333764
+    },
+    {
+        "M": 896,
+        "N": 832,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 43.008000
+    },
+    {
+        "M": 3328,
+        "N": 2688,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.491255
+    },
+    {
+        "M": 832,
+        "N": 1856,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.628521
+    },
+    {
+        "M": 1152,
+        "N": 1664,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.617376
+    },
+    {
+        "M": 3968,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.940351
+    },
+    {
+        "M": 192,
+        "N": 10752,
+        "K": 2176,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.623962
+    },
+    {
+        "M": 3456,
+        "N": 9728,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.370337
+    },
+    {
+        "M": 3456,
+        "N": 2688,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.713144
+    },
+    {
+        "M": 2816,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.140334
+    },
+    {
+        "M": 1536,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.494770
+    },
+    {
+        "M": 3200,
+        "N": 3840,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.387798
+    },
+    {
+        "M": 2944,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.779058
+    },
+    {
+        "M": 9728,
+        "N": 192,
+        "K": 2432,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 76.174391
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.918756
+    },
+    {
+        "M": 10752,
+        "N": 4608,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.249780
+    },
+    {
+        "M": 1280,
+        "N": 1600,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 82.231911
+    },
+    {
+        "M": 2688,
+        "N": 2688,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.985160
+    },
+    {
+        "M": 1152,
+        "N": 1856,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 83.480642
+    },
+    {
+        "M": 3328,
+        "N": 3968,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.519890
+    },
+    {
+        "M": 2688,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 110.136709
+    },
+    {
+        "M": 12288,
+        "N": 9728,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.724079
+    },
+    {
+        "M": 12800,
+        "N": 2688,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.954072
+    },
+    {
+        "M": 1216,
+        "N": 1856,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.130188
+    },
+    {
+        "M": 1728,
+        "N": 1664,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.325210
+    },
+    {
+        "M": 2432,
+        "N": 3968,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.010779
+    },
+    {
+        "M": 10240,
+        "N": 9728,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.172524
+    },
+    {
+        "M": 832,
+        "N": 1792,
+        "K": 9728,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 65.754674
+    },
+    {
+        "M": 10240,
+        "N": 15872,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.379427
+    },
+    {
+        "M": 1472,
+        "N": 1536,
+        "K": 16384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.615169
+    },
+    {
+        "M": 8704,
+        "N": 2688,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 83.076259
+    },
+    {
+        "M": 14336,
+        "N": 1664,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 79.983584
+    },
+    {
+        "M": 3840,
+        "N": 4096,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.587302
+    },
+    {
+        "M": 3456,
+        "N": 3840,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.774672
+    },
+    {
+        "M": 2944,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.246968
+    },
+    {
+        "M": 1024,
+        "N": 1600,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 68.102959
+    },
+    {
+        "M": 1536,
+        "N": 1664,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.493412
+    },
+    {
+        "M": 3200,
+        "N": 4096,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.167489
+    },
+    {
+        "M": 1280,
+        "N": 3840,
+        "K": 12800,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.406720
+    },
+    {
+        "M": 3712,
+        "N": 7680,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.103719
+    },
+    {
+        "M": 10240,
+        "N": 14848,
+        "K": 12800,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.327729
+    },
+    {
+        "M": 9728,
+        "N": 14848,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.864169
+    },
+    {
+        "M": 4096,
+        "N": 9728,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.290071
+    },
+    {
+        "M": 15360,
+        "N": 1600,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.277812
+    },
+    {
+        "M": 2816,
+        "N": 4096,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.724948
+    },
+    {
+        "M": 9216,
+        "N": 8704,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.234010
+    },
+    {
+        "M": 1216,
+        "N": 1920,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.551345
+    },
+    {
+        "M": 2688,
+        "N": 3968,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.869639
+    },
+    {
+        "M": 1728,
+        "N": 1600,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.356676
+    },
+    {
+        "M": 1088,
+        "N": 4096,
+        "K": 10752,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.672387
+    },
+    {
+        "M": 4096,
+        "N": 13312,
+        "K": 16384,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.129089
+    },
+    {
+        "M": 8192,
+        "N": 13312,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.450816
+    },
+    {
+        "M": 1280,
+        "N": 1664,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.736810
+    },
+    {
+        "M": 1536,
+        "N": 1664,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.420665
+    },
+    {
+        "M": 5120,
+        "N": 11776,
+        "K": 12288,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.910245
+    },
+    {
+        "M": 6144,
+        "N": 1536,
+        "K": 576,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.835936
+    },
+    {
+        "M": 13312,
+        "N": 5120,
+        "K": 11776,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.351323
+    },
+    {
+        "M": 12800,
+        "N": 8192,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.168720
+    },
+    {
+        "M": 14848,
+        "N": 4096,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.961775
+    },
+    {
+        "M": 4096,
+        "N": 5120,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 116.362471
+    },
+    {
+        "M": 1472,
+        "N": 1792,
+        "K": 12288,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 114.383647
+    },
+    {
+        "M": 128,
+        "N": 14336,
+        "K": 1984,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.689034
+    },
+    {
+        "M": 1088,
+        "N": 1856,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.369830
+    },
+    {
+        "M": 1408,
+        "N": 1472,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.353883
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 91.923602
+    },
+    {
+        "M": 3456,
+        "N": 8192,
+        "K": 768,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.805100
+    },
+    {
+        "M": 14336,
+        "N": 12288,
+        "K": 14336,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.778600
+    },
+    {
+        "M": 7168,
+        "N": 4608,
+        "K": 15360,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.740663
+    },
+    {
+        "M": 9728,
+        "N": 8192,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.169674
+    },
+    {
+        "M": 2560,
+        "N": 3968,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.997358
+    },
+    {
+        "M": 1664,
+        "N": 1856,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.014166
+    },
+    {
+        "M": 1536,
+        "N": 1536,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.884776
+    },
+    {
+        "M": 1280,
+        "N": 9728,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.550985
+    },
+    {
+        "M": 1664,
+        "N": 1600,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.891992
+    },
+    {
+        "M": 2816,
+        "N": 3968,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 93.314189
+    },
+    {
+        "M": 3712,
+        "N": 2688,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 103.413546
+    },
+    {
+        "M": 3456,
+        "N": 3968,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.034010
+    },
+    {
+        "M": 1408,
+        "N": 11264,
+        "K": 3200,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.619240
+    },
+    {
+        "M": 2560,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.816430
+    },
+    {
+        "M": 1728,
+        "N": 832,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.082608
+    },
+    {
+        "M": 13824,
+        "N": 832,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 81.699798
+    },
+    {
+        "M": 1536,
+        "N": 1984,
+        "K": 16384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.583799
+    },
+    {
+        "M": 1280,
+        "N": 1600,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.496550
+    },
+    {
+        "M": 9216,
+        "N": 12800,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.856424
+    },
+    {
+        "M": 1664,
+        "N": 1472,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 97.671098
+    },
+    {
+        "M": 1664,
+        "N": 1536,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.632850
+    },
+    {
+        "M": 1344,
+        "N": 1472,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.914068
+    },
+    {
+        "M": 4096,
+        "N": 4608,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 35.985449
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.455103
+    },
+    {
+        "M": 1600,
+        "N": 2688,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.010150
+    },
+    {
+        "M": 1216,
+        "N": 1728,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.635348
+    },
+    {
+        "M": 5632,
+        "N": 8192,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.501157
+    },
+    {
+        "M": 3200,
+        "N": 3840,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.610575
+    },
+    {
+        "M": 1344,
+        "N": 1792,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.305426
+    },
+    {
+        "M": 1664,
+        "N": 15360,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 87.039131
+    },
+    {
+        "M": 1152,
+        "N": 1792,
+        "K": 448,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 53.670148
+    },
+    {
+        "M": 2560,
+        "N": 4096,
+        "K": 2304,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.762473
+    },
+    {
+        "M": 1472,
+        "N": 1856,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.921948
+    },
+    {
+        "M": 15872,
+        "N": 128,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.679048
+    },
+    {
+        "M": 1664,
+        "N": 1472,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.085601
+    },
+    {
+        "M": 1280,
+        "N": 1664,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.306617
+    },
+    {
+        "M": 3456,
+        "N": 9728,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 50.632483
+    },
+    {
+        "M": 3456,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.607895
+    },
+    {
+        "M": 1472,
+        "N": 128,
+        "K": 9728,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 64.684884
+    },
+    {
+        "M": 8192,
+        "N": 5632,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.605594
+    },
+    {
+        "M": 15360,
+        "N": 15360,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.635577
+    },
+    {
+        "M": 3968,
+        "N": 128,
+        "K": 10752,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.840039
+    },
+    {
+        "M": 7168,
+        "N": 1536,
+        "K": 512,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 95.791607
+    },
+    {
+        "M": 1344,
+        "N": 1920,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.102370
+    },
+    {
+        "M": 1152,
+        "N": 1472,
+        "K": 9728,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.759799
+    },
+    {
+        "M": 1280,
+        "N": 1536,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 56.123602
+    },
+    {
+        "M": 9728,
+        "N": 3840,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.844675
+    },
+    {
+        "M": 15872,
+        "N": 128,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.240882
+    },
+    {
+        "M": 11264,
+        "N": 13824,
+        "K": 10752,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.636775
+    },
+    {
+        "M": 2432,
+        "N": 4096,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.189284
+    },
+    {
+        "M": 1344,
+        "N": 1984,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.895376
+    },
+    {
+        "M": 11776,
+        "N": 5632,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.148889
+    },
+    {
+        "M": 3072,
+        "N": 3968,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.264345
+    },
+    {
+        "M": 3712,
+        "N": 14848,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 25.842585
+    },
+    {
+        "M": 3456,
+        "N": 3840,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 109.650833
+    },
+    {
+        "M": 2944,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 99.700185
+    },
+    {
+        "M": 3840,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.049984
+    },
+    {
+        "M": 3328,
+        "N": 4096,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.499836
+    },
+    {
+        "M": 8704,
+        "N": 5632,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.250993
+    },
+    {
+        "M": 3712,
+        "N": 8192,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.377959
+    },
+    {
+        "M": 8192,
+        "N": 14336,
+        "K": 15872,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.439948
+    },
+    {
+        "M": 1408,
+        "N": 1664,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.941184
+    },
+    {
+        "M": 2688,
+        "N": 4096,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 111.031184
+    },
+    {
+        "M": 12288,
+        "N": 13824,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.496429
+    },
+    {
+        "M": 1600,
+        "N": 1792,
+        "K": 14336,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 84.398671
+    },
+    {
+        "M": 4096,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.923170
+    },
+    {
+        "M": 6144,
+        "N": 5120,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.756224
+    },
+    {
+        "M": 9216,
+        "N": 9216,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.849425
+    },
+    {
+        "M": 1280,
+        "N": 1536,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.058736
+    },
+    {
+        "M": 1088,
+        "N": 1728,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.162047
+    },
+    {
+        "M": 1664,
+        "N": 1920,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.575447
+    },
+    {
+        "M": 1408,
+        "N": 14848,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 89.673445
+    },
+    {
+        "M": 12800,
+        "N": 5120,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.793381
+    },
+    {
+        "M": 15872,
+        "N": 4096,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.105156
+    },
+    {
+        "M": 2560,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.722692
+    },
+    {
+        "M": 14336,
+        "N": 11776,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.751559
+    },
+    {
+        "M": 3584,
+        "N": 3968,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.852382
+    },
+    {
+        "M": 1344,
+        "N": 832,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 70.824378
+    },
+    {
+        "M": 4096,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 92.138481
+    },
+    {
+        "M": 8704,
+        "N": 6656,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 116.342271
+    },
+    {
+        "M": 1664,
+        "N": 1600,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.167229
+    },
+    {
+        "M": 4096,
+        "N": 4096,
+        "K": 3072,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.014994
+    },
+    {
+        "M": 1280,
+        "N": 1472,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 54.367108
+    },
+    {
+        "M": 13312,
+        "N": 6656,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.511773
+    },
+    {
+        "M": 896,
+        "N": 128,
+        "K": 15360,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.834192
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.827347
+    },
+    {
+        "M": 4096,
+        "N": 13312,
+        "K": 7680,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.227003
+    },
+    {
+        "M": 1216,
+        "N": 10752,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 107.302400
+    },
+    {
+        "M": 1600,
+        "N": 1664,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.101023
+    },
+    {
+        "M": 12800,
+        "N": 9216,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.093036
+    },
+    {
+        "M": 9728,
+        "N": 8704,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.519786
+    },
+    {
+        "M": 6144,
+        "N": 4096,
+        "K": 14848,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 117.409305
+    },
+    {
+        "M": 3712,
+        "N": 13824,
+        "K": 128,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 26.483292
+    },
+    {
+        "M": 7680,
+        "N": 128,
+        "K": 2176,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.782227
+    },
+    {
+        "M": 960,
+        "N": 1600,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.168049
+    },
+    {
+        "M": 1728,
+        "N": 15872,
+        "K": 2816,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.172880
+    },
+    {
+        "M": 13312,
+        "N": 128,
+        "K": 2560,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 63.372792
+    },
+    {
+        "M": 6656,
+        "N": 13824,
+        "K": 5632,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.351499
+    },
+    {
+        "M": 1600,
+        "N": 1472,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 60.449357
+    },
+    {
+        "M": 11776,
+        "N": 12288,
+        "K": 11264,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.713270
+    },
+    {
+        "M": 4096,
+        "N": 9728,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.204225
+    },
+    {
+        "M": 1024,
+        "N": 1920,
+        "K": 576,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 69.527390
+    },
+    {
+        "M": 896,
+        "N": 1856,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.163593
+    },
+    {
+        "M": 4096,
+        "N": 15360,
+        "K": 8192,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.596105
+    },
+    {
+        "M": 11264,
+        "N": 11776,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.193935
+    },
+    {
+        "M": 3328,
+        "N": 3840,
+        "K": 2816,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.740408
+    },
+    {
+        "M": 11776,
+        "N": 8704,
+        "K": 8704,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.947333
+    },
+    {
+        "M": 1536,
+        "N": 1984,
+        "K": 832,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.670870
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.163518
+    },
+    {
+        "M": 9216,
+        "N": 8192,
+        "K": 9728,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.828072
+    },
+    {
+        "M": 1408,
+        "N": 832,
+        "K": 1984,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.280013
+    },
+    {
+        "M": 1536,
+        "N": 1600,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 58.653939
+    },
+    {
+        "M": 3456,
+        "N": 7680,
+        "K": 192,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 38.443568
+    },
+    {
+        "M": 1600,
+        "N": 1728,
+        "K": 640,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.554118
+    },
+    {
+        "M": 1600,
+        "N": 1984,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.316635
+    },
+    {
+        "M": 10240,
+        "N": 13312,
+        "K": 4608,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.700236
+    },
+    {
+        "M": 6144,
+        "N": 192,
+        "K": 3200,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.494724
+    },
+    {
+        "M": 3584,
+        "N": 3840,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 112.652302
+    },
+    {
+        "M": 1024,
+        "N": 10752,
+        "K": 320,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 67.795861
+    },
+    {
+        "M": 1216,
+        "N": 1600,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 78.742665
+    },
+    {
+        "M": 1472,
+        "N": 1984,
+        "K": 768,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.424121
+    },
+    {
+        "M": 1024,
+        "N": 15360,
+        "K": 2944,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 108.120809
+    },
+    {
+        "M": 3072,
+        "N": 3840,
+        "K": 2176,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 94.829253
+    },
+    {
+        "M": 960,
+        "N": 1600,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 62.417882
+    },
+    {
+        "M": 3968,
+        "N": 1728,
+        "K": 16384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.254126
+    },
+    {
+        "M": 3712,
+        "N": 3840,
+        "K": 2048,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 96.683919
+    },
+    {
+        "M": 12288,
+        "N": 4096,
+        "K": 13312,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.394713
+    },
+    {
+        "M": 1024,
+        "N": 1472,
+        "K": 512,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 59.038551
+    },
+    {
+        "M": 1728,
+        "N": 1536,
+        "K": 2048,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 106.135155
+    },
+    {
+        "M": 3072,
+        "N": 4096,
+        "K": 2560,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 102.628631
+    },
+    {
+        "M": 8704,
+        "N": 10752,
+        "K": 10240,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 121.131951
+    },
+    {
+        "M": 896,
+        "N": 1728,
+        "K": 1920,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 61.277888
+    },
+    {
+        "M": 1024,
+        "N": 4096,
+        "K": 256,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 57.113928
+    },
+    {
+        "M": 3456,
+        "N": 2688,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.024204
+    },
+    {
+        "M": 3456,
+        "N": 2688,
+        "K": 2944,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 98.123422
+    },
+    {
+        "M": 2944,
+        "N": 2688,
+        "K": 2432,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.697333
+    },
+    {
+        "M": 16384,
+        "N": 5632,
+        "K": 6656,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 120.126019
+    },
+    {
+        "M": 2432,
+        "N": 3968,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 100.053664
+    },
+    {
+        "M": 2816,
+        "N": 832,
+        "K": 11264,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 101.777740
+    },
+    {
+        "M": 128,
+        "N": 15360,
+        "K": 1984,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 74.921301
+    },
+    {
+        "M": 3840,
+        "N": 8192,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.758835
+    },
+    {
+        "M": 1152,
+        "N": 12800,
+        "K": 832,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 85.358030
+    },
+    {
+        "M": 1280,
+        "N": 1728,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 87.448344
+    },
+    {
+        "M": 1280,
+        "N": 5120,
+        "K": 448,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 73.962434
+    },
+    {
+        "M": 15360,
+        "N": 1472,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 80.764136
+    },
+    {
+        "M": 3712,
+        "N": 4096,
+        "K": 2688,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 104.339328
+    },
+    {
+        "M": 3328,
+        "N": 13312,
+        "K": 384,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 71.807664
+    },
+    {
+        "M": 3584,
+        "N": 10752,
+        "K": 640,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.394481
+    },
+    {
+        "M": 3712,
+        "N": 4096,
+        "K": 3200,
+        "category": "medium_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 105.684856
+    },
+    {
+        "M": 1664,
+        "N": 14848,
+        "K": 704,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 88.743771
+    },
+    {
+        "M": 4608,
+        "N": 6656,
+        "K": 13824,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 118.098863
+    },
+    {
+        "M": 7680,
+        "N": 9216,
+        "K": 6144,
+        "category": "large_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 119.827749
+    },
+    {
+        "M": 1024,
+        "N": 1856,
+        "K": 704,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 77.215085
+    },
+    {
+        "M": 1408,
+        "N": 1600,
+        "K": 1856,
+        "category": "small_gemm",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 90.455102
+    },
+    {
+        "M": 3328,
+        "N": 192,
+        "K": 12288,
+        "category": "skinny_tall",
+        "teraflops_per_second_cublas_f16_alpha1_beta1": 55.519127
+    }
+]

@@ -1,0 +1,45 @@
+{
+    "name": "MLIR-CUDA-RL",
+
+    // 1. Dónde encontrar el Dockerfile
+    // Le dice a VS Code que use el Dockerfile en la carpeta padre
+    "build": {
+        "dockerfile": "../Dockerfile",
+        "context": ".."
+    },
+
+    // 2. Argumentos para "docker run"
+    // Esto es CLAVE. "runArgs" le pasa el flag "--gpus all"
+    "runArgs": [
+        "--gpus=all"
+    ],
+
+    // 3. Montar tu código
+    // Esto es mejor que el flag "-v". Mapea tu carpeta de proyecto (donde
+    // está el .devcontainer) a la carpeta /workspace DENTRO del contenedor.
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached",
+    "workspaceFolder": "/workspace",
+
+    // 4. Personalizaciones de VS Code (opcional pero genial)
+    // Instala extensiones DENTRO del contenedor
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",       // Extensión de Python
+                "ms-vscode.cpptools",     // Extensión de C++
+                "njpwerner.autodocstring" // Para documentar código Python
+            ],
+            // Ajustes para que la terminal y el intérprete funcionen
+            "settings": {
+                "terminal.integrated.defaultProfile.linux": "bash",
+                "python.defaultInterpreterPath": "/usr/bin/python3"
+            }
+        }
+    },
+
+    // 5. Usuario
+    // Ejecuta el contenedor como tu usuario local (mejor que 'root')
+    "remoteUser": "root" 
+    // Nota: Dejarlo como 'root' es más simple para un entorno de desarrollo
+    // donde instalas paquetes. Si tienes problemas de permisos, déjalo así.
+}
